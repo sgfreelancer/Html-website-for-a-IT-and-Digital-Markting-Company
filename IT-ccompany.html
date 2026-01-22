@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGrow - IT & Digital Marketing Solutions</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: #0a2540;
+            padding: 20px 40px;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #0a2540, #003c8f);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .section {
+            padding: 60px 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #0a2540;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #003c8f;
+        }
+
+        .about, .contact {
+            text-align: center;
+        }
+
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .contact button {
+            background: #003c8f;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .contact button:hover {
+            background: #0a2540;
+        }
+
+        footer {
+            background: #0a2540;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TechGrow</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>IT & Digital Marketing Solutions</h2>
+    <p>We help businesses grow with innovative IT services, digital marketing strategies, and cutting-edge technology.</p>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern, responsive websites and web applications tailored to your business.</p>
+        </div>
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>SEO, Social Media Marketing, Google Ads & brand growth strategies.</p>
+        </div>
+        <div class="card">
+            <h3>IT Consulting</h3>
+            <p>Smart IT solutions to improve efficiency and business performance.</p>
+        </div>
+        <div class="card">
+            <h3>App Development</h3>
+            <p>Custom mobile applications for Android and iOS platforms.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <h2>About Us</h2>
+    <p>
+        TechGrow is a professional IT & Digital Marketing company dedicated to delivering 
+        high-quality digital solutions that help businesses succeed in the digital world.
+    </p>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 TechGrow. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
